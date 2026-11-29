@@ -648,7 +648,6 @@ function createCheckoutCard(orders) {
     const card = document.createElement('div');
     card.className = 'checkout-cards';
     card.dataset.id = orders.id;
-    console.log(orders)
     // Image
     const imageWrap = document.createElement('div');
     imageWrap.className = 'checkout-images';
@@ -1083,9 +1082,6 @@ function Order(clickbtn) {
 // Whatsapp Order
 function whatsapporder() {
     fare = deliveryfare[farecheck] || 0
-    console.log(Customerdetailscta()[0])
-    console.log(Customerdetailscta()[1])
-    console.log(checkouttotal(order, deliveryfare[farecheck]))
     let finalwhatsapporder = '----------CUSTOMER DETAILS----------\n'
     if (deliverystatus() == 'Pick Up') {
         if (Customerdetailscta()[4] === '') {
