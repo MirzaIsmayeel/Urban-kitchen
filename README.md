@@ -6,7 +6,7 @@ A modern and responsive restaurant website that does more than display a menu. C
 
 ## 🌐 Live Demo
 
-Live Website: [add your live link]
+Live Website: [https://mirzaismayeel.github.io/Urban-kitchen/]
 
 ## ✨ Features
 
@@ -72,37 +72,38 @@ This solution is designed to help restaurant businesses by:
 
 Tested on the live site:
 
-| | Mobile | Desktop |
-|---|---|---|
-| Performance | 83 | 99 |
-| Accessibility | 96 | 96 |
-| Best Practices | 100 | 100 |
-| SEO | 100 | 100 |
+|                |   Mobile  | Desktop |
+|----------------|-----------|---------|
+| Performance    |    83     |   99    |
+| Accessibility  |    96     |   96    |
+| Best Practices |    100    |   100   |
+| SEO            |    100    |   100   |
 
 Image optimization reduced estimated image savings from 411 KiB to 148 KiB. Mobile performance is the main area left to improve.
 
 ## 🖼️ Screenshots
 
 ### Home Page
-![Home Page](doc/images/home.png)
+![Home Page](assets/Screenshorts/UrbanKitchenhome.png)
 
 ### Menu Section
-![Menu Section](doc/images/menu.png)
+![Menu Section](assets/Screenshorts/urbanmenu.png)
 
 ### Shopping Cart
-![Shopping Cart](doc/images/cart.png)
+![Shopping Cart](assets/Screenshorts/urbanshopigcart.png)
 
 ### Customer Details and Delivery Charges
-![Customer Details](doc/images/checkout.png)
+![Customer Details](assets/Screenshorts/Urbancustomerdetails.png)
 
 ### WhatsApp Order Message
-![WhatsApp Order Message](doc/images/whatsapp-order.png)
+![WhatsApp Cash on Delivery Order Message](assets/Screenshorts/urbancashondelivery.png)
+![WhatsApp Pick Up Order Message](assets/Screenshorts/urbanpickup.png)
 
 ### Table Reservation
-![Table Reservation](doc/images/reservation.png)
+![Table Reservation](assets/Screenshorts/reservetable.png)
 
 ### Mobile View
-![Mobile View](doc/images/mobile.png)
+![Mobile View](assets/Screenshorts/mobileprieview.png)
 
 ## 🛠️ Technologies Used
 
@@ -122,13 +123,21 @@ Image optimization reduced estimated image savings from 411 KiB to 148 KiB. Mobi
 ```
 urban-kitchen/
 ├── assets/
+     ├────Fonts 
+     ├────Icon-SVG
+     ├────Images
+     ├────Logo
+     ├────Menu-Items
+     ├────Screenshorts 
+     ├────Testimonials 
+     ├────Top-dishies 
 ├── CSS/
-├── Data/
-├── doc/
-│   └── images/
-├── javaScript/
+     ├────Style.css
+     ├────Style2.css 
+├── JavaScript/
+    ├────Index.js 
+├── favicon.icon/
 ├── index.html
-├── menu.html
 ├── README.md
 └── .gitignore
 ```
@@ -140,13 +149,6 @@ urban-kitchen/
 3. Open `index.html` in your browser.
 
 No installation or build tools are required.
-
-## 🧭 Roadmap
-
-- [ ] Improve mobile performance (remaining image savings)
-- [ ] Fix remaining accessibility items to reach 100
-- [ ] Require a delivery area before building the WhatsApp order
-- [ ] Rebuild the cart in React as a comparison
 
 ## 👨‍💻 Author
 
